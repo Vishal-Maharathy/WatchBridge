@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Matches the iPhone icon: activity rings + glowing heart with pulse. Generated; see tools in ios/. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#1AB4FF39" android:strokeWidth="2.7" android:pathData="M54.0,23.0 A31.0,31.0 0 1,1 54.0,85.0 A31.0,31.0 0 1,1 54.0,23.0" />
+    <path android:strokeColor="#8CB4FF39" android:strokeWidth="2.7" android:strokeLineCap="round" android:pathData="M54.00,23.00 A31.0,31.0 0 1,1 23.55,48.19" />
+    <path android:strokeColor="#1AFF4F70" android:strokeWidth="2.7" android:pathData="M54.0,26.6 A27.4,27.4 0 1,1 54.0,81.4 A27.4,27.4 0 1,1 54.0,26.6" />
+    <path android:strokeColor="#8CFF4F70" android:strokeWidth="2.7" android:strokeLineCap="round" android:pathData="M54.00,26.60 A27.4,27.4 0 1,1 35.24,73.97" />
+    <path android:strokeColor="#1A39DCFF" android:strokeWidth="2.7" android:pathData="M54.0,30.2 A23.8,23.8 0 1,1 54.0,77.8 A23.8,23.8 0 1,1 54.0,30.2" />
+    <path android:strokeColor="#8C39DCFF" android:strokeWidth="2.7" android:strokeLineCap="round" android:pathData="M54.00,30.20 A23.8,23.8 0 0,1 56.98,77.61" />
+    <group android:pivotX="54" android:pivotY="54.5" android:scaleX="0.72" android:scaleY="0.72">
+        <group android:pivotX="54" android:pivotY="54.5" android:scaleX="1.16" android:scaleY="1.16">
+            <path android:fillColor="#22FF3B5C" android:pathData="M54,76 C54,76 31,62 31,46 C31,38.5 36.8,33 43.6,33 C48.2,33 52,35.6 54,39.4 C56,35.6 59.8,33 64.4,33 C71.2,33 77,38.5 77,46 C77,62 54,76 54,76 Z" />
+        </group>
+        <group android:pivotX="54" android:pivotY="54.5" android:scaleX="1.08" android:scaleY="1.08">
+            <path android:fillColor="#40FF3B5C" android:pathData="M54,76 C54,76 31,62 31,46 C31,38.5 36.8,33 43.6,33 C48.2,33 52,35.6 54,39.4 C56,35.6 59.8,33 64.4,33 C71.2,33 77,38.5 77,46 C77,62 54,76 54,76 Z" />
+        </group>
+        <path android:pathData="M54,76 C54,76 31,62 31,46 C31,38.5 36.8,33 43.6,33 C48.2,33 52,35.6 54,39.4 C56,35.6 59.8,33 64.4,33 C71.2,33 77,38.5 77,46 C77,62 54,76 54,76 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="54" android:startY="33" android:endX="54" android:endY="76" android:startColor="#FFFF6A7F" android:endColor="#FFE8173F" />
+            </aapt:attr>
+        </path>
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M34,52 L45,52 L49,44 L55,60 L59,50 L74,50" />
+    </group>
+</vector>

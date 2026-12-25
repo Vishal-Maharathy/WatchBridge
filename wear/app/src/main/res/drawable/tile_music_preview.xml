@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tile picker preview: Now Playing card with three controls. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp" android:height="192dp" android:viewportWidth="192" android:viewportHeight="192">
+    <path android:fillColor="#FF000000" android:pathData="M96,0a96,96 0,1 1,0 192a96,96 0,1 1,0 -192z" />
+    <path android:fillColor="#FFFF8A3D" android:pathData="M90,34v10.55c-0.59,-0.34 -1.27,-0.55 -2,-0.55 -2.21,0 -4,1.79 -4,4s1.79,4 4,4 4,-1.79 4,-4V38h4V34h-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M52,68h88v10h-88z" />
+    <path android:fillColor="#FF8E8E96" android:pathData="M66,86h60v7h-60z" />
+    <path android:fillColor="#FF2A2A30" android:pathData="M54,126m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <path android:fillColor="#FFFF8A3D" android:pathData="M96,126m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <path android:fillColor="#FF2A2A30" android:pathData="M138,126m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <path android:fillColor="#FF000000" android:pathData="M91,116v20l15,-10z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M48,120h3v12h-3zM52,126l9,6v-12z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M132,132l9,-6l-9,-6v12zM142,120h3v12h-3z" />
+</vector>

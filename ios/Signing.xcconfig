@@ -1,0 +1,9 @@
+// Code signing defaults for WatchBridge.
+//
+// Don't edit this file. Copy Local.xcconfig.example to Local.xcconfig (git-ignored)
+// and put your own Apple Team ID and a unique bundle identifier there.
+
+PRODUCT_BUNDLE_IDENTIFIER = com.example.watchbridge
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
